@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY FIRST WEBSITE</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      background: linear-gradient(to top , rgb(3, 11, 70) , rgb(4, 2, 19));
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      list-style: none;
+    }
+
+    .nav a {
+      color: lightgreen;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      position: relative;
+      transition: 0.3s ease-in-out;
+    }
+
+    .nav a:hover {
+      color: #fff;
+      transform: scale(1.1);
+    }
+
+    h1 span {
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 6px 14px;
+      color: #fff;
+    }
+
+    h1 {
+      color: #f3f2f2;
+      margin: 20px;
+      text-align: center;
+    }
+
+    p {
+      color: #ffffff;
+      font-size: 20px;
+      text-align: center;
+      margin: 20px auto;
+      max-width: 800px;
+      line-height: 1.6;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      margin: 20px auto;
+      padding: 12px 30px;
+      color: #fff;
+      background: linear-gradient(to right, #00ffcc, #0077ff);
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      background: linear-gradient(to right, #0077ff, #00ffcc);
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+      color: #000;
+    }
+
+    /* Skills Section */
+    .skills {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: left;
+    }
+
+    .skill {
+      margin: 15px 0;
+    }
+
+    .skill-name {
+      color: #fff;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .progress {
+      background: #333;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 12px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(to right, #00ffcc, #0077ff);
+      width: 0;
+      animation: loadSkill 2s forwards;
+    }
+
+    @keyframes loadSkill {
+      from { width: 0; }
+      to { width: var(--skill-level); }
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .si a {
+      display: inline-flex;
+      padding: 8px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      font-size: 20px;
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .si a:hover {
+      background: #00ffcc;
+      box-shadow: 0 0 15px #00ffcc;
+      color: #000;
+    }
+
+    .footer-text {
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="#">🏠 Home</a>
+      <a href="#">👨‍💻 About</a>
+      <a href="#">📩 Contact</a>
+    </nav>
+  </header>
+
+  <h1><span>🏠 Home Page</span></h1>
+  <p>💻 A passionate web developer dedicated to creating beautiful, functional, and user-friendly digital experiences.  
+  ✨ I combine creativity with technical expertise to build solutions that make an impact.</p>
+  <div style="text-align:center;">
+    <a href="#about" class="btn">🚀 Learn More</a>
+  </div>
+
+  <h1 id="about"><span>👨‍💻 About Me</span></h1>
+  <p>👋 My name is <b>Shalom Amsalu</b>, and I'm a passionate student with a big dream — to become a skilled programmer who creates tools, websites, and applications that make a real difference.  
+
+  ⚽ Besides coding, I love playing football which teaches me teamwork, discipline, and strategy. Whether on the field or at my desk, I give my best to reach my goals.</p>
+
+  <h1><span>⚡ Skills</span></h1>
+  <div class="skills">
+    <div class="skill">
+      <div class="skill-name">🌐 Web Development</div>
+      <div class="progress"><div class="progress-bar" style="--skill-level: 90%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">🎨 Design</div>
+      <div class="progress"><div class="progress-bar" style="--skill-level: 80%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">🐍 Python</div>
+      <div class="progress"><div class="progress-bar" style="--skill-level: 70%;"></div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">⚽ Football</div>
+      <div class="progress"><div class="progress-bar" style="--skill-level: 95%;"></div></div>
+    </div>
+  </div>
+
+  <h1><span>📩 Contact</span></h1>
+  <p>📧 Feel free to <a href="mailto:amseshalom@gmail.com" class="btn">Email Me</a> anytime!  
+  📍 Location: Addis Ababa, Ethiopia</p>
+
+  <footer>
+    <div class="si">
+      <a href="#"><i class="ri-github-fill"></i></a>
+      <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+      <a href="#"><i class="ri-instagram-fill"></i></a>
+      <a href="#"><i class="ri-telegram-fill"></i></a>
+    </div>
+    <p class="footer-text">© 2025 Shalom Amsalu | All Rights Reserved 🌍</p>
+  </footer>
+</body>
+</html>
